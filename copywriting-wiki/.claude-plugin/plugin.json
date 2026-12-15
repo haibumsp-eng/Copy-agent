@@ -1,0 +1,9 @@
+{
+  "name": "copywriting-wiki",
+  "version": "0.1.0",
+  "description": "Thư viện kiến thức copywriting (direct response, awareness, sophistication, avatar, headline, offer, cold email...) để Claude tra cứu và áp dụng khi viết và sửa copy.",
+  "author": {
+    "name": "Hải"
+  },
+  "license": "UNLICENSED"
+}

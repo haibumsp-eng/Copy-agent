@@ -1,0 +1,13 @@
+{
+  "name": "hai-plugins",
+  "owner": {
+    "name": "Hải"
+  },
+  "plugins": [
+    {
+      "name": "copywriting-wiki",
+      "source": "./copywriting-wiki",
+      "description": "Thư viện kiến thức copywriting cho Claude Code"
+    }
+  ]
+}
